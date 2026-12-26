@@ -99,3 +99,5 @@ Country detection uses the `ipwho.is` service: a peer's public IP address is sen
 ## Interface and startup
 
 GTorrent supports dark and light themes, Russian and English languages, the system tray, minimizing to the tray when the window is closed, starting with Windows, and starting minimized to the tray.
+
+**Created by: frz** [frz](https://github.com/frz13)
